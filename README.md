@@ -1,18 +1,22 @@
-### Hi there!! I'm Lázaro Queiroz 👋
+<img src="./banner.svg" width="100%" alt="Lázaro Queiroz — Desenvolvedor Full Stack | TypeScript, Node.js e React">
 
-<div align="center">
-  <a href="https://github.com/lazaroq11">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lazaroq11&show_icons=true&theme=merko&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lazaroq11&layout=compact&langs_count=7&theme=merko"/>
-</div>
+<p>Desde 2023, trabalho no <strong>UOL</strong> com publicidade digital. Parte do meu trabalho é criar anúncios interativos e cuidar do desempenho deles. Também desenvolvo ferramentas internas com TypeScript, Express e Next.js.</p>
 
- ##
- 
-<div> 
- <a href="https://discord.gg/hm5W5bHP" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:lazaroq11@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/lazaroq11/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
+<p>Antes de trabalhar com publicidade, fiz pesquisa em robótica e visão computacional na UNEB, onde me formei em Sistemas de Informação.</p>
 
- 
-</div>
+<h2>Projetos selecionados</h2>
+
+<h3><a href="https://github.com/lazaroq11/eccomerce_api">API de e-commerce</a></h3>
+<p><code>NestJS</code> <code>Prisma</code> <code>PostgreSQL</code></p>
+<p>No checkout, o <a href="https://github.com/lazaroq11/eccomerce_api/blob/master/src/orders/orders.service.ts">serviço de pedidos</a> verifica a disponibilidade antes de criar o pedido e usa os preços do catálogo para calcular o subtotal.</p>
+
+<h3><a href="https://github.com/lazaroq11/GianniniStore-gRPC">Giannini Store</a></h3>
+<p><code>Node.js</code> <code>gRPC</code></p>
+<p>Nesse projeto, usei gRPC para fazer a comunicação entre o cliente e o servidor de uma loja.</p>
+
+<h3><a href="https://github.com/lazaroq11/TodoList-ShadcnUI">Lista de tarefas</a></h3>
+<p><code>React</code> <code>TypeScript</code> <code>Vite</code></p>
+<p>Uma lista simples em React. Ao abrir a página, ela busca no navegador as tarefas dos últimos 30 dias.</p>
+
+<hr>
+<p>Salvador, BA · <a href="https://www.linkedin.com/in/lazaroq11/">LinkedIn</a></p>
