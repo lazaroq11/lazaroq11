@@ -2,7 +2,7 @@
 
 Moro em Salvador, me formei em Sistemas de Informação na UNEB e hoje trabalho como desenvolvedor no UOL.
 
-Gosto de trabalhar tanto na interface quanto nas APIs. Por aqui, compartilho alguns projetos que desenvolvi fora do trabalho.
+Na faculdade, fiz iniciação científica em robótica. Usava Python e OpenCV pra explorar como um robô pode interpretar o que vê pela câmera.
 
 <img width="354" src="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,nodejs,express,nestjs,postgres,supabase,aws,docker,wordpress&perline=13" alt="TypeScript, JavaScript, React, Vue, Next.js, Node.js, Express, NestJS, PostgreSQL, Supabase, AWS, Docker e WordPress">
 
