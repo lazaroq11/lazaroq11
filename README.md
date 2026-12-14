@@ -1,8 +1,10 @@
-<img src="./banner.svg" width="100%" alt="Lázaro Queiroz — Desenvolvedor Full Stack | TypeScript, Node.js e React">
+# Lázaro Queiroz
 
 <p>Desde 2023, trabalho no <strong>UOL</strong> com publicidade digital. Parte do meu trabalho é criar anúncios interativos e cuidar do desempenho deles. Também desenvolvo ferramentas internas com TypeScript, Express e Next.js.</p>
 
 <p>Antes de trabalhar com publicidade, fiz pesquisa em robótica e visão computacional na UNEB, onde me formei em Sistemas de Informação.</p>
+
+<p><img src="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,nodejs,express,nestjs,postgres,supabase,aws,docker,wordpress&perline=7" alt="TypeScript, JavaScript, React, Vue, Next.js, Node.js, Express, NestJS, PostgreSQL, Supabase, AWS, Docker e WordPress"></p>
 
 <h2>Projetos</h2>
 
