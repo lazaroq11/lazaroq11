@@ -12,8 +12,8 @@
 
 **[API de e-commerce](https://github.com/lazaroq11/eccomerce_api)** · [Como o checkout confere o estoque e calcula o pedido](https://github.com/lazaroq11/eccomerce_api/blob/master/src/orders/orders.service.ts)
 
-**Currículo Studio** · Editor de currículos com importação de PDF e Word, prévia em A4 e versões por vaga.
+**[Currículo Studio ↗](https://curriculostudio.vercel.app/)** · Editor de currículos com importação de PDF e Word, prévia em A4 e versões por vaga.
 
-**ContaImpostos** · Calculadoras em Next.js. Um dos testes percorre salários de R$ 0 a R$ 15 mil, de real em real, para conferir as mudanças de faixa.
+**[ContaImpostos ↗](https://www.contaimpostos.com.br/)** · Calculadoras em Next.js. Um dos testes percorre salários de R$ 0 a R$ 15 mil, de real em real, para conferir as mudanças de faixa.
 
 [LinkedIn](https://www.linkedin.com/in/lazaroq11/)
