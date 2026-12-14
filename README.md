@@ -1,19 +1,31 @@
 # Lázaro Queiroz
 
+Moro em Salvador, me formei em Sistemas de Informação na UNEB e hoje trabalho como desenvolvedor no UOL.
+
+Gosto de trabalhar tanto na interface quanto nas APIs. Por aqui, compartilho alguns projetos que desenvolvi fora do trabalho.
+
 <img width="354" src="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,nodejs,express,nestjs,postgres,supabase,aws,docker,wordpress&perline=13" alt="TypeScript, JavaScript, React, Vue, Next.js, Node.js, Express, NestJS, PostgreSQL, Supabase, AWS, Docker e WordPress">
 
-## Rifas Online
+## Projetos
 
-![Rifas Online em sete etapas, da criação da rifa ao resultado](./rifas.gif)
+### Rifas Online
 
-<sub>Capturas da aplicação em ambiente de teste com dados fictícios.</sub>
+Quem organiza a rifa cria a página, compartilha o link e acompanha as reservas pelo painel. Quem participa escolhe os números, recebe as instruções de pagamento e pode voltar ao mesmo link pra conferir o resultado.
 
-## Outros projetos
+<img src="./rifas.gif" width="540" alt="Da criação da rifa à divulgação do número vencedor, passando pela reserva e pela confirmação do pagamento">
 
-**[API de e-commerce](https://github.com/lazaroq11/eccomerce_api)** · [Como o checkout confere o estoque e calcula o pedido](https://github.com/lazaroq11/eccomerce_api/blob/master/src/orders/orders.service.ts)
+<sub>Demonstração com dados fictícios.</sub>
 
-**[Currículo Studio ↗](https://curriculostudio.vercel.app/)** · Editor de currículos com importação de PDF e Word, prévia em A4 e versões por vaga.
+### [Currículo Studio ↗](https://curriculostudio.vercel.app/)
 
-**[ContaImpostos ↗](https://www.contaimpostos.com.br/)** · Calculadoras em Next.js. Um dos testes percorre salários de R$ 0 a R$ 15 mil, de real em real, para conferir as mudanças de faixa.
+Editor de currículos que permite importar arquivos em PDF ou Word, acompanhar a prévia em A4 e salvar uma versão pra cada vaga.
+
+### [ContaImpostos ↗](https://www.contaimpostos.com.br/)
+
+Calculadoras pra simular o salário líquido, conferir descontos e comparar propostas CLT e PJ.
+
+### [API de e-commerce](https://github.com/lazaroq11/eccomerce_api)
+
+API de loja virtual com catálogo, carrinho, cupons e pedidos. No [checkout](https://github.com/lazaroq11/eccomerce_api/blob/master/src/orders/orders.service.ts), a API confere o estoque e calcula o subtotal com os preços do catálogo.
 
 [LinkedIn](https://www.linkedin.com/in/lazaroq11/)
