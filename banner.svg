@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 214" width="960" height="214">
+<defs><linearGradient id="bg"><stop stop-color="#0c1729"/><stop offset="1" stop-color="#133443"/></linearGradient><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#91e6df" opacity=".22"/></pattern></defs>
+<rect width="960" height="214" rx="14" fill="url(#bg)"/><path fill="url(#dots)" d="M570 0H946Q960 0 960 14V200Q960 214 946 214H570Z"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="43" y="58" font-size="17" letter-spacing="3" fill="#6cf3cf">DESENVOLVEDOR FULL STACK</text><text x="40" y="124" font-size="57" fill="#fff" font-weight="700">Lázaro Queiroz</text><text x="44" y="170" font-size="21" fill="#c6dbea">TypeScript   ·   Node.js   ·   React</text></g>
+<g fill="#102839" stroke-width="3" stroke-linejoin="round"><path d="M668 139l110-54 110 54-110 54Z" stroke="#628bde"/><path d="M668 107l110-54 110 54-110 54Z" stroke="#50b5d9"/><path d="M668 75l110-54 110 54-110 54Z" stroke="#6cf3cf"/><path d="M759 63l-21 12 21 12m38-24 21 12-21 12m-10-32-18 40" fill="none" stroke="#6cf3cf" stroke-width="5"/></g></svg>
