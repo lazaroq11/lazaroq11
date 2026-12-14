@@ -1,8 +1,8 @@
-# Lázaro Queiroz
+# Hi 👋
 
-Moro em Salvador, me formei em Sistemas de Informação na UNEB e hoje trabalho como desenvolvedor no UOL.
+Sou desenvolvedor de software no UOL e formado em Sistemas de Informação pela UNEB. Tenho experiência com desenvolvimento web, desde a construção de interfaces até a implementação de APIs e integração de sistemas.
 
-Na faculdade, fiz iniciação científica em robótica. Usava Python e OpenCV pra explorar como um robô pode interpretar o que vê pela câmera.
+Gosto de explorar novas tecnologias, entender como as coisas funcionam e transformar ideias em aplicações.
 
 <img width="354" src="https://skillicons.dev/icons?i=ts,js,react,vue,nextjs,nodejs,express,nestjs,postgres,supabase,aws,docker,wordpress&perline=13" alt="TypeScript, JavaScript, React, Vue, Next.js, Node.js, Express, NestJS, PostgreSQL, Supabase, AWS, Docker e WordPress">
 
